@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introduction to SkilScout</title>
+  <!-- Embed the Chatbase chatbot script here (as provided) -->
+  <script>
+    (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="E9kyLRyLULvy-Q7BW_6DB";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+  </script>
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Welcome to SkilScout</h1>
+    <p>Your ultimate platform for discovering and honing skills. Explore, learn, and grow with our AI-powered tools!</p>
+  </header>
+  
+  <main>
+    <section id="intro">
+      <h2>What is SkilScout?</h2>
+      <p>SkilScout is designed to help you scout and develop new skills through interactive learning experiences. Whether you're a beginner or an expert, our chatbot is here to guide you.</p>
+      <p>Chat with our AI assistant below to get started!</p>
+    </section>
+    
+    <!-- The chatbot will embed here automatically via the script -->
+    <div id="chatbot-container">
+      <!-- Placeholder for the chatbot (Chatbase handles the rendering) -->
+      <p>Loading chatbot...</p>
+    </div>
+  </main>
+  
+  <footer>
+    <p>&copy; 2023 SkilScout. All rights reserved.</p>
+  </footer>
+  
+  <!-- Optional: Add any custom JS here if needed -->
+  <script src="/script.js"></script>
+</body>
+</html>
